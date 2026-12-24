@@ -8,7 +8,7 @@
              d:DesignHeight="450" d:DesignWidth="800">
     <Grid Width="200">
         <Grid Margin="15,15,15,15" Background="#7FFFFFFF" Height="300" Width="170">
-            <Image x:Name="image" Margin="-68,-8,0,132"
+            <Image x:Name="image" Margin="0,-8,0,132"
                    Stretch="UniformToFill"
                    Source="/Images/background.jpg"/>
 

@@ -15,7 +15,12 @@ namespace FurnitureStore_Сизов.Pages
         {
             InitializeComponent();
 
-            items.Add(new Item("Шкаф", 20000, "kbgygjl8c0u9jov_53541192.jpg"));
+            items.Add(new Item("Шкаф1", 20014200, "1.png"));
+            items.Add(new Item("Шкаф2", 201000, "2.png"));
+            items.Add(new Item("Шкаф3", 22000, "3.png"));
+            items.Add(new Item("Шкаф4", 28000, "4.png"));
+            items.Add(new Item("Шкаф5", 25000, "5.png"));
+
 
             LoadItems();
         }
